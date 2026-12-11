@@ -1,3 +1,9 @@
+# pRoloc 1.55
+
+## Changes in version 1.55.0
+
+- New devel version
+
 # pRoloc 1.53
 
 ## Changes in version 1.53.3
@@ -33,7 +39,7 @@
 ## Changes in version 1.49.2
 
 - Change link to codeberg/lpsvm-tl-code
-- An optimised version of tagm_mcmc was implemented. It should 
+- An optimised version of tagm_mcmc was implemented. It should
   be faster and more memory efficient
 
 ## Changes in version 1.49.1
